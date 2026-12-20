@@ -42,6 +42,7 @@
         modules = defaults ++ [
           ./ganymede
           "${mod}/hardware/ddcci.nix"
+          "${mod}/services/sunshine.nix"
 
           (hm homeImports.main)
         ];

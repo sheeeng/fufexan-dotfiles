@@ -11,6 +11,7 @@
       "networkmanager"
       "plugdev"
       "transmission"
+      "uinput"
       "video"
       "wheel"
     ];
